@@ -170,7 +170,7 @@ IMPOSE/
 ```bibtex
 @article{pan2026impose,
   title={Identity-Consistent Multi-Pose Generation of Contactless Fingerprints},
-  author={Pan, Zhiyu and Guan, Xiongjun and Feng, Jianjiang and Zhou, Jie},
+  author={Pan, Zhiyu and Xu, Zhaoliang and Guan, Xiongjun and Feng, Jianjiang and Zhou, Jie},
   journal={arXiv preprint arXiv:2605.03830},
   year={2026}
 }
