@@ -8,11 +8,11 @@
 [![License](https://img.shields.io/badge/License-Apache_2.0-lightgrey.svg)](#-license)
 [![Institution](https://img.shields.io/badge/Institution-Tsinghua_University-purple.svg)](https://www.tsinghua.edu.cn/)
 
-[**Zhiyu Pan**](https://github.com/Yu-Yy), [**Xiongjun Guan**](https://github.com/XiongjunGuan), **Jianjiang Feng**, and **Jie Zhou**
+[**Zhiyu Pan**](https://github.com/Yu-Yy), **Zhaoliang Xu**, [**Xiongjun Guan**](https://github.com/XiongjunGuan), **Jianjiang Feng**, and **Jie Zhou**
 
 **Department of Automation, Tsinghua University**
 
-> **Under review**. Preprint available at [arXiv:2605.03830](https://arxiv.org/abs/2605.03830).
+> **Accepted by IEEE Transactions on Information Forensics and Security (TIFS)**, 2026. Preprint available at [arXiv:2605.03830](https://arxiv.org/abs/2605.03830).
 
 ---
 
